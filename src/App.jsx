@@ -11,6 +11,7 @@ import Footer from './components/Footer';
 
 import ScrollProgress from './components/ui/ScrollProgress';
 import SystemStatus from './components/ui/SystemStatus';
+import CustomCursor from './components/ui/CustomCursor';
 
 function App() {
   const [isDarkMode, setIsDarkMode] = useState(true);
@@ -27,6 +28,7 @@ function App() {
 
   return (
     <div className={`min-h-screen bg-slate-50 dark:bg-slate-950 font-sans text-slate-900 dark:text-slate-100 selection:bg-blue-200 dark:selection:bg-blue-900 transition-colors duration-300`}>
+      <CustomCursor />
       <ScrollProgress />
       <SystemStatus />
       <Navbar isDarkMode={isDarkMode} toggleTheme={toggleTheme} />

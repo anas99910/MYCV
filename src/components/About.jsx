@@ -1,10 +1,17 @@
 import { Shield, Server, Users } from 'lucide-react';
 import Section from './ui/Section';
+import { motion } from 'framer-motion';
 
 const About = () => {
     return (
         <Section id="about" className="py-20 bg-white dark:bg-slate-900 transition-colors duration-300">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <motion.div 
+                initial={{ opacity: 0, y: 50 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-100px" }}
+                transition={{ duration: 0.6 }}
+                className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
+            >
                 <div className="lg:grid lg:grid-cols-2 lg:gap-16 items-center mb-16">
                     <div className="lg:text-left text-center">
                         <h2 className="text-base text-blue-600 dark:text-blue-400 font-semibold tracking-wide uppercase">About Me</h2>
@@ -68,7 +75,7 @@ const About = () => {
                         </div>
                     </dl>
                 </div>
-            </div>
+            </motion.div>
         </Section>
     );
 };

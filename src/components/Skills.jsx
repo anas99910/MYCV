@@ -1,10 +1,17 @@
 import { GraduationCap, Terminal } from 'lucide-react';
 import Section from './ui/Section';
+import { motion } from 'framer-motion';
 
 const Skills = () => {
     return (
         <Section id="skills" className="py-20 bg-slate-50 dark:bg-slate-950 transition-colors duration-300">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <motion.div 
+                initial={{ opacity: 0, y: 50 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-100px" }}
+                transition={{ duration: 0.6 }}
+                className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
+            >
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
                     <div>
                         <h3 className="text-2xl font-bold text-slate-900 dark:text-white mb-8 flex items-center">
@@ -101,7 +108,7 @@ const Skills = () => {
                         </div>
                     </div>
                 </div>
-            </div>
+            </motion.div>
         </Section>
     );
 };

@@ -1,11 +1,47 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import Section from './ui/Section';
 import Terminal from './ui/Terminal';
 import MatrixRain from './ui/MatrixRain';
-
+import { Canvas } from '@react-three/fiber';
+import { Float, Sphere, MeshDistortMaterial } from '@react-three/drei';
 import { ArrowDown } from 'lucide-react';
 
+const titles = [
+    "Technical Field Support Engineer",
+    "Full Stack Developer",
+    "Systems Administrator"
+];
+
 const Hero = ({ isDarkMode }) => {
+    const [titleIndex, setTitleIndex] = useState(0);
+    const [currentText, setCurrentText] = useState('');
+    const [isDeleting, setIsDeleting] = useState(false);
+
+    useEffect(() => {
+        const timeout = setTimeout(() => {
+            const fullText = titles[titleIndex];
+            
+            if (!isDeleting && currentText === fullText) {
+                setTimeout(() => setIsDeleting(true), 2000);
+                return;
+            }
+
+            if (isDeleting && currentText === '') {
+                setIsDeleting(false);
+                setTitleIndex((prev) => (prev + 1) % titles.length);
+                return;
+            }
+
+            const nextText = isDeleting 
+                ? fullText.substring(0, currentText.length - 1)
+                : fullText.substring(0, currentText.length + 1);
+
+            setCurrentText(nextText);
+        }, isDeleting ? 30 : 80);
+
+        return () => clearTimeout(timeout);
+    }, [currentText, isDeleting, titleIndex]);
+
     return (
         <Section className="relative bg-slate-900 dark:bg-black text-white py-24 lg:py-32 overflow-hidden transition-colors duration-300">
             {/* Animated Background */}
@@ -29,8 +65,11 @@ const Hero = ({ isDarkMode }) => {
                                 Anas Ben Chikhe
                             </span>
                         </h1>
-                        <p className="mt-4 text-xl text-slate-300 sm:mt-6 leading-relaxed max-w-2xl">
-                            <span className="text-blue-400 font-semibold">Technical Field Support Engineer</span> specialized in incident management, system integration, and delivering exceptional user experiences.
+                        <p className="mt-4 text-xl text-slate-300 sm:mt-6 leading-relaxed max-w-2xl h-20 sm:h-16">
+                            <span className="text-blue-400 font-semibold border-r-2 border-blue-400 pr-1 animate-pulse">
+                                {currentText}
+                            </span>
+                            <br className="hidden sm:block" /> specialized in incident management, system integration, and delivering exceptional user experiences.
                         </p>
                         <div className="mt-10 sm:max-w-lg sm:mx-auto sm:text-center lg:text-left lg:mx-0 flex flex-col sm:flex-row gap-5">
                             <a href="#contact" className="group relative inline-flex items-center justify-center px-8 py-4 text-base font-bold text-white transition-all duration-200 bg-blue-600 font-sans rounded-lg hover:bg-blue-700 hover:shadow-[0_0_20px_rgba(37,99,235,0.4)] hover:-translate-y-1 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-600">
@@ -43,7 +82,17 @@ const Hero = ({ isDarkMode }) => {
                     </div>
                     <div className="mt-16 lg:mt-0 lg:col-span-5 relative">
                         {/* 3D Scene */}
-
+                        <div className="absolute -top-40 -right-32 w-[500px] h-[500px] opacity-40 z-0 pointer-events-none hidden md:block">
+                            <Canvas camera={{ position: [0, 0, 5] }}>
+                                <ambientLight intensity={0.5} />
+                                <directionalLight position={[10, 10, 5]} intensity={1} />
+                                <Float speed={2} rotationIntensity={2} floatIntensity={2}>
+                                    <Sphere args={[1.5, 64, 64]}>
+                                        <MeshDistortMaterial color="#3b82f6" attach="material" distort={0.5} speed={2} roughness={0.2} metalness={0.8} />
+                                    </Sphere>
+                                </Float>
+                            </Canvas>
+                        </div>
 
                         {/* Terminal */}
                         <div className="relative z-10">
