@@ -19,9 +19,19 @@ const Skills = () => {
                         </h3>
                         <div className="space-y-6">
                             <div className="bg-white/90 dark:bg-slate-900/90 backdrop-blur-sm p-6 rounded-lg shadow-sm border border-slate-100 dark:border-slate-800 transition-all duration-300 hover:shadow-md hover:border-blue-500/30 group">
-                                <span className="text-sm text-blue-600 dark:text-blue-400 font-bold">2023</span>
-                                <h4 className="text-lg font-bold text-slate-900 dark:text-white mt-1">ALX Software Engineering</h4>
-                                <p className="text-slate-600 dark:text-slate-400 mb-4">ALX Africa</p>
+                                <span className="text-sm text-blue-600 dark:text-blue-400 font-bold">Jan 2024 - Feb 2025</span>
+                                <h4 className="text-lg font-bold text-slate-900 dark:text-white mt-1">ALX Software Engineering – Back-End Specialization</h4>
+                                <p className="text-slate-600 dark:text-slate-400 mb-4">
+                                    ALX Africa ·{' '}
+                                    <a
+                                        href="https://intranet.alxswe.com/certificates/e9x2zXB3rS"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="text-blue-600 dark:text-blue-400 hover:underline"
+                                    >
+                                        Verify ID: e9x2zXB3rS
+                                    </a>
+                                </p>
                                 <div className="relative overflow-hidden rounded-md border border-slate-200 dark:border-slate-700 group-hover:border-blue-500/50 transition-colors">
                                     <img
                                         src={`${import.meta.env.BASE_URL}alx-cert.png`}
@@ -38,7 +48,7 @@ const Skills = () => {
                             <div className="bg-white/90 dark:bg-slate-900/90 backdrop-blur-sm p-6 rounded-lg shadow-sm border border-slate-100 dark:border-slate-800 transition-all duration-300 hover:shadow-md hover:border-blue-500/30 group">
                                 <span className="text-sm text-blue-600 dark:text-blue-400 font-bold">2019 - 2020</span>
                                 <h4 className="text-lg font-bold text-slate-900 dark:text-white mt-1">Specialized Diploma in Software Development</h4>
-                                <p className="text-slate-600 dark:text-slate-400 mb-4">Computer Science | ISTA Roches noires</p>
+                                <p className="text-slate-600 dark:text-slate-400 mb-4">Computer Science | ISTA Roches Noires</p>
                                 <div className="relative overflow-hidden rounded-md border border-slate-200 dark:border-slate-700 group-hover:border-blue-500/50 transition-colors">
                                     <img
                                         src={`${import.meta.env.BASE_URL}digital-diploma.png`}
@@ -62,7 +72,25 @@ const Skills = () => {
                             <div className="space-y-6">
                                 <div>
                                     <div className="flex justify-between mb-1">
-                                        <span className="text-base font-medium text-slate-700 dark:text-slate-300">Incident Tracking (ServiceNow)</span>
+                                        <span className="text-base font-medium text-slate-700 dark:text-slate-300">iTAC.MES.Suite &amp; Industrial IT/OT</span>
+                                        <span className="text-sm font-medium text-blue-600 dark:text-blue-400">Advanced</span>
+                                    </div>
+                                    <div className="w-full bg-slate-200 dark:bg-slate-700 rounded-full h-2.5">
+                                        <div className="bg-blue-600 dark:bg-blue-500 h-2.5 rounded-full" style={{ width: '92%' }}></div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div className="flex justify-between mb-1">
+                                        <span className="text-base font-medium text-slate-700 dark:text-slate-300">PowerShell, C# &amp; SQL Automation</span>
+                                        <span className="text-sm font-medium text-blue-600 dark:text-blue-400">Advanced</span>
+                                    </div>
+                                    <div className="w-full bg-slate-200 dark:bg-slate-700 rounded-full h-2.5">
+                                        <div className="bg-blue-600 dark:bg-blue-500 h-2.5 rounded-full" style={{ width: '88%' }}></div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div className="flex justify-between mb-1">
+                                        <span className="text-base font-medium text-slate-700 dark:text-slate-300">ServiceNow, Active Directory &amp; WDS/WSUS</span>
                                         <span className="text-sm font-medium text-blue-600 dark:text-blue-400">Expert</span>
                                     </div>
                                     <div className="w-full bg-slate-200 dark:bg-slate-700 rounded-full h-2.5">
@@ -71,25 +99,7 @@ const Skills = () => {
                                 </div>
                                 <div>
                                     <div className="flex justify-between mb-1">
-                                        <span className="text-base font-medium text-slate-700 dark:text-slate-300">Systems Integration</span>
-                                        <span className="text-sm font-medium text-blue-600 dark:text-blue-400">Advanced</span>
-                                    </div>
-                                    <div className="w-full bg-slate-200 dark:bg-slate-700 rounded-full h-2.5">
-                                        <div className="bg-blue-600 dark:bg-blue-500 h-2.5 rounded-full" style={{ width: '90%' }}></div>
-                                    </div>
-                                </div>
-                                <div>
-                                    <div className="flex justify-between mb-1">
-                                        <span className="text-base font-medium text-slate-700 dark:text-slate-300">IT Security (GPO, Antivirus)</span>
-                                        <span className="text-sm font-medium text-blue-600 dark:text-blue-400">Advanced</span>
-                                    </div>
-                                    <div className="w-full bg-slate-200 dark:bg-slate-700 rounded-full h-2.5">
-                                        <div className="bg-blue-600 dark:bg-blue-500 h-2.5 rounded-full" style={{ width: '85%' }}></div>
-                                    </div>
-                                </div>
-                                <div>
-                                    <div className="flex justify-between mb-1">
-                                        <span className="text-base font-medium text-slate-700 dark:text-slate-300">Technical Support (L1/L2)</span>
+                                        <span className="text-base font-medium text-slate-700 dark:text-slate-300">Technical Support (L1/L2) &amp; Poka-Yoke</span>
                                         <span className="text-sm font-medium text-blue-600 dark:text-blue-400">Expert</span>
                                     </div>
                                     <div className="w-full bg-slate-200 dark:bg-slate-700 rounded-full h-2.5">
@@ -98,11 +108,35 @@ const Skills = () => {
                                 </div>
                             </div>
                             <div className="mt-8 pt-6 border-t border-slate-100 dark:border-slate-800">
+                                <h4 className="text-sm font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wide mb-3">Core Stack</h4>
+                                <div className="flex gap-2 flex-wrap">
+                                    {[
+                                        'iTAC.MES.Suite',
+                                        'PowerShell',
+                                        'C#',
+                                        'SQL',
+                                        'ServiceNow',
+                                        'Active Directory',
+                                        'WDS / WSUS',
+                                        'Poka-Yoke',
+                                        'OEE (TRP)',
+                                        'IDoc / ERP-MES',
+                                        'Firebase',
+                                        'Tailwind CSS',
+                                        'React',
+                                    ].map((tech) => (
+                                        <span key={tech} className="px-3 py-1 bg-blue-50 dark:bg-blue-900/20 text-blue-700 dark:text-blue-300 border border-blue-100 dark:border-blue-800/50 rounded-full text-xs font-medium">
+                                            {tech}
+                                        </span>
+                                    ))}
+                                </div>
+                            </div>
+                            <div className="mt-8 pt-6 border-t border-slate-100 dark:border-slate-800">
                                 <h4 className="text-sm font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wide mb-3">Languages</h4>
                                 <div className="flex gap-4 flex-wrap">
                                     <span className="px-3 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded-full text-sm">Arabic (Native)</span>
+                                    <span className="px-3 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded-full text-sm">English (Professional · Duolingo 129)</span>
                                     <span className="px-3 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded-full text-sm">French (Professional)</span>
-                                    <span className="px-3 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded-full text-sm">English (Professional)</span>
                                 </div>
                             </div>
                         </div>

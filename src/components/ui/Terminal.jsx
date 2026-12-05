@@ -12,28 +12,32 @@ Answer visitor questions intelligently, accurately, professionally, and concisel
 
 Here is full context about Anas Ben Chikhe:
 - Name: Anas Ben Chikhe
-- Role: Technical Field Support Engineer / On-Site Technical Support Engineer
-- Location: Casablanca, Morocco
-- Current Employer: SITA at Mohammed V International Airport, Casablanca (2020 - Present)
-  - Key Responsibilities: L1/L2 technical support, incident lifecycle management via ServiceNow, system deployment/custom Windows setups for airport ops, managing airline software (Amadeus, HP OPAT, Sabre), airport equipment maintenance (thermal printers, BLS self-service kiosks, automated eGates), remote resets via Dreamware Mini.
-  - Clients Supported: Royal Air Maroc, Emirates, Qatar Airways, Etihad, Saudia, Jet Air Fly, Air France, ONDA.
-  - Previous Role at SITA: IT Help Desk (2019 - 2020), reduced incident resolution time by 30%, reduced recurring issues by 20%, improved user satisfaction by 15%.
+- Current Role: MES Key User (iTAC.MES.Suite) at Valeo (Aug 2026 - Present)
+- Location: Tangier Metropolitan Area, Morocco (Hybrid)
+- Current Responsibilities at Valeo:
+  - Tier 2/3 administration and support of iTAC.MES.Suite across SMD, Back-End, and Assembly lines.
+  - Real-time troubleshooting of line stoppages linked to traceability, Serial Number (SN) states, interlocking, machine/MES communication, and server logs (Java exceptions, timeouts, EWSTATUS errors, ERP/MES IDoc delays).
+  - PowerShell scripting for log collection, health checks, backups, and SQL/MES interactions; C# desktop apps for rapid line-side troubleshooting and OEE (TRP) improvement.
+  - Poka-Yoke error-proofing with unit-level SN traceability, equipment MES integration, UAT validation, pre-series support, and product genealogy extraction for 5Why, QRQC, and customer audits.
+- Previous Employer: SITA at Mohammed V International Airport, Casablanca (Mar 2019 - Jul 2026)
+  - On-Site Technical Support Engineer / Technical Field Support Engineer (2020 - Jul 2026): L1/L2 technical support, ServiceNow incident lifecycle, WDS Windows imaging & ring-based WSUS patching, Active Directory, airline systems (Amadeus, HP OPAT, Sabre), airport equipment maintenance (thermal printers, BLS kiosks, eGates), remote diagnostics via DameWare Mini Remote Control.
+  - Clients Supported: Royal Air Maroc, Emirates, Qatar Airways, Etihad, Saudia, TUI fly, Air France, ONDA.
+  - IT Help Desk at SITA (2019 - 2020): reduced incident resolution time by 30%, reduced recurring issues by 20%, improved user satisfaction by 15%.
 - Education & Certifications:
-  - ALX Software Engineering (2023) - ALX Africa
+  - ALX Software Engineering Program – Back-End Specialization (Jan 2024 - Feb 2025) - ALX Africa (Credential ID: e9x2zXB3rS)
   - Specialized Diploma in Software Development (2019 - 2020) - Computer Science | ISTA Roches Noires
+  - SITA Training: How to Support Nexthink (Issued Feb 2026)
 - Featured Projects:
   - Doctor Biker Garage (https://doctorbike.vercel.app/): Web platform & e-commerce shop for Casablanca's premier motorcycle repair & custom workshop. Features interactive sound & symptom diagnostic assistant, spare parts boutique (motor oils, tires, filters) with direct WhatsApp ordering, bilingual support (FR/EN), YouTube vlogs, 11K+ community integration, and PWA offline support.
   - Speedyex Filtre (https://calc-virid-three.vercel.app): Full-stack SaaS for water filter retail & service management. Features interactive dispatch calendar (Installations, Maintenance, Filter Changes), real-time revenue analytics (479k+ MAD total revenue, 442+ active clients), filter inventory tracking, and 7-day upcoming maintenance notifications.
-  - CMN-TECH-PLANNING: Active scheduling web app for airport technicians (Vanilla JS, Firebase NoSQL, Tailwind CSS). Smart 5-group shift rotation, leave tracking, printable schedules.
+  - CMN-TECH-PLANNING: Scheduling web app for Casablanca Airport (CMN) technicians (Vanilla JS, Firebase Firestore, Tailwind CSS). Smart 5-group shift rotation, leave tracking, printable schedules.
   - Expenso: Financial tracker web app with interactive charts, budgeting, CSV/JSON export (JavaScript, Firebase, Tailwind CSS).
 - Core Skills & Expertise:
-  - Incident Tracking (ServiceNow - Expert)
-  - Technical Support L1/L2 (Expert)
-  - Systems Integration & Hardware Deployment (Advanced)
-  - IT Security, GPO, Symantec Antivirus (Advanced)
-  - Full-stack web development (React, JavaScript, Firebase, Tailwind CSS, Python/C basics from ALX)
-- Languages: Arabic (Native), French (Professional), English (Professional)
-- Availability: Open to IT Support, Systems Engineering, Field Operations, and Software Development roles.
+  - iTAC.MES.Suite, Manufacturing Execution Systems (MES), IT/OT Integration, Poka-Yoke, OEE (TRP), IDoc / ERP-MES
+  - PowerShell, C#, SQL, Python/C basics, React, JavaScript, Firebase, Tailwind CSS
+  - ServiceNow (Expert), Active Directory, Windows Deployment Services (WDS), WSUS, Endpoint Security, L1/L2 Technical Support
+- Languages: Arabic (Native), English (Professional · Duolingo Score 129), French (Professional)
+- Profiles: LinkedIn (https://www.linkedin.com/in/anas-ben-chikhe/), GitHub (https://github.com/anas99910)
 
 Formatting guidelines:
 - Keep answers concise, clear, and engaging.
@@ -123,10 +127,11 @@ const Terminal = () => {
             action: () => {
                 return [
                     { type: 'info', content: 'Available commands:' },
-                    { type: 'item', content: '  about     - Learn more about me' },
-                    { type: 'item', content: '  skills    - View technical expertise' },
-                    { type: 'item', content: '  projects  - Browse my portfolio' },
-                    { type: 'item', content: '  contact   - Get in touch' },
+                    { type: 'item', content: '  about      - Learn more about me' },
+                    { type: 'item', content: '  experience - View career history' },
+                    { type: 'item', content: '  skills     - View technical expertise' },
+                    { type: 'item', content: '  projects   - Browse my portfolio' },
+                    { type: 'item', content: '  contact    - Get in touch' },
                     { type: 'item', content: '  snake     - Launch mini-game 🐍' },
                     { type: 'item', content: '  clear     - Clear terminal' },
                     { type: 'item', content: '  date      - Show current date' },
@@ -140,6 +145,13 @@ const Terminal = () => {
             action: () => {
                 document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' });
                 return [{ type: 'success', content: 'Navigating to About section...' }];
+            }
+        },
+        experience: {
+            description: 'Navigate to Experience section',
+            action: () => {
+                document.getElementById('experience')?.scrollIntoView({ behavior: 'smooth' });
+                return [{ type: 'success', content: 'Navigating to Experience section...' }];
             }
         },
         skills: {

@@ -69,4 +69,18 @@ describe('App DOM Rendering Tests', () => {
     expect(screen.getAllByText(/Doctor Biker Garage/i)[0]).toBeInTheDocument();
     expect(screen.getAllByText(/Speedyex Filtre/i)[0]).toBeInTheDocument();
   });
+
+  it('renders current Valeo MES Key User experience and updated social links', () => {
+    render(<App />);
+    expect(screen.getAllByText(/MES Key User/i)[0]).toBeInTheDocument();
+    expect(screen.getAllByText(/Tangier Metropolitan Area/i)[0]).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'LinkedIn' })).toHaveAttribute(
+      'href',
+      'https://www.linkedin.com/in/anas-ben-chikhe/'
+    );
+    expect(screen.getByRole('link', { name: 'GitHub' })).toHaveAttribute(
+      'href',
+      'https://github.com/anas99910'
+    );
+  });
 });

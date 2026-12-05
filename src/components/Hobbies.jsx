@@ -24,7 +24,7 @@ const Hobbies = () => {
         },
         {
             title: "Programming",
-            description: "Continuously learning new technologies and building personal projects. turning ideas into functional code.",
+            description: "Continuously learning new technologies and building personal projects, turning ideas into functional code.",
             icon: <Code className="w-8 h-8 text-green-600 dark:text-green-400" />,
             tags: ["Development", "Learning", "Innovation"]
         }

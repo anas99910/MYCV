@@ -231,7 +231,7 @@ const Projects = () => {
                                     </div>
                                     <div className="ml-4">
                                         <h5 className="text-lg font-medium text-slate-900 dark:text-white">Inventory & Maintenance Alerts</h5>
-                                        <p className="mt-1 text-slate-500 dark:text-slate-400 text-sm">Automated stock monitoring for replacement filters (`os-pro7`, `OS-OCN23`) combined with 7-day upcoming client maintenance notifications.</p>
+                                        <p className="mt-1 text-slate-500 dark:text-slate-400 text-sm">Automated stock monitoring for replacement filters (os-pro7, OS-OCN23) combined with 7-day upcoming client maintenance notifications.</p>
                                     </div>
                                 </div>
                             </div>

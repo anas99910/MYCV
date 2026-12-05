@@ -1,4 +1,4 @@
-import { Shield, Server, Users } from 'lucide-react';
+import { Shield, Server, Cpu } from 'lucide-react';
 import Section from './ui/Section';
 import { motion } from 'framer-motion';
 
@@ -16,10 +16,10 @@ const About = () => {
                     <div className="lg:text-left text-center">
                         <h2 className="text-base text-blue-600 dark:text-blue-400 font-semibold tracking-wide uppercase">About Me</h2>
                         <p className="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-4xl">
-                            Dedicated to Operational Excellence
+                            Industrial IT/OT & MES Engineer
                         </p>
                         <p className="mt-4 max-w-2xl text-xl text-slate-500 dark:text-slate-400 lg:mx-0 mx-auto">
-                            I am an IT professional based in Casablanca with a passion for solving complex technical issues and optimizing systems.
+                            Based in the Tangier Metropolitan Area with 7+ years of experience supporting mission-critical 24/7 operations and automotive manufacturing execution systems.
                         </p>
                     </div>
                     <div className="mt-10 lg:mt-0 flex justify-center lg:justify-end">
@@ -41,36 +41,36 @@ const About = () => {
                         <div className="relative bg-slate-50/90 dark:bg-slate-800/90 backdrop-blur-sm p-6 rounded-xl border border-slate-100 dark:border-slate-700 shadow-sm hover:shadow-lg hover:shadow-blue-500/20 hover:border-blue-500/40 transition-all duration-300 group">
                             <dt>
                                 <div className="absolute flex items-center justify-center h-12 w-12 rounded-md bg-blue-500 text-white">
-                                    <Shield className="h-6 w-6" />
-                                </div>
-                                <p className="ml-16 text-lg leading-6 font-medium text-slate-900 dark:text-white">Incident Management</p>
-                            </dt>
-                            <dd className="mt-2 ml-16 text-base text-slate-500 dark:text-slate-400">
-                                Expertise in tracking, prioritizing, and resolving incidents using ServiceNow, ensuring minimal downtime and swift resolution.
-                            </dd>
-                        </div>
-
-                        <div className="relative bg-slate-50/90 dark:bg-slate-800/90 backdrop-blur-sm p-6 rounded-xl border border-slate-100 dark:border-slate-700 shadow-sm hover:shadow-lg hover:shadow-blue-500/20 hover:border-blue-500/40 transition-all duration-300 group">
-                            <dt>
-                                <div className="absolute flex items-center justify-center h-12 w-12 rounded-md bg-blue-500 text-white">
                                     <Server className="h-6 w-6" />
                                 </div>
-                                <p className="ml-16 text-lg leading-6 font-medium text-slate-900 dark:text-white">System Integration</p>
+                                <p className="ml-16 text-lg leading-6 font-medium text-slate-900 dark:text-white">MES &amp; IT/OT Systems</p>
                             </dt>
                             <dd className="mt-2 ml-16 text-base text-slate-500 dark:text-slate-400">
-                                Proven track record of deploying software solutions, reducing rollout times by 40% and boosting user adoption.
+                                Tier 2/3 administration of iTAC.MES.Suite across SMD, Back-End, and Assembly lines—resolving traceability, interlocking, and ERP/MES (IDoc) issues.
                             </dd>
                         </div>
 
                         <div className="relative bg-slate-50/90 dark:bg-slate-800/90 backdrop-blur-sm p-6 rounded-xl border border-slate-100 dark:border-slate-700 shadow-sm hover:shadow-lg hover:shadow-blue-500/20 hover:border-blue-500/40 transition-all duration-300 group">
                             <dt>
                                 <div className="absolute flex items-center justify-center h-12 w-12 rounded-md bg-blue-500 text-white">
-                                    <Users className="h-6 w-6" />
+                                    <Cpu className="h-6 w-6" />
                                 </div>
-                                <p className="ml-16 text-lg leading-6 font-medium text-slate-900 dark:text-white">User Support & Training</p>
+                                <p className="ml-16 text-lg leading-6 font-medium text-slate-900 dark:text-white">Automation &amp; Tooling</p>
                             </dt>
                             <dd className="mt-2 ml-16 text-base text-slate-500 dark:text-slate-400">
-                                Skilled at simplifying complex IT concepts for non-technical staff, improving overall user satisfaction and efficiency.
+                                Building PowerShell automation scripts and C# desktop applications for OEE (TRP) improvement, Poka-Yoke error-proofing, and SQL/MES diagnostics.
+                            </dd>
+                        </div>
+
+                        <div className="relative bg-slate-50/90 dark:bg-slate-800/90 backdrop-blur-sm p-6 rounded-xl border border-slate-100 dark:border-slate-700 shadow-sm hover:shadow-lg hover:shadow-blue-500/20 hover:border-blue-500/40 transition-all duration-300 group">
+                            <dt>
+                                <div className="absolute flex items-center justify-center h-12 w-12 rounded-md bg-blue-500 text-white">
+                                    <Shield className="h-6 w-6" />
+                                </div>
+                                <p className="ml-16 text-lg leading-6 font-medium text-slate-900 dark:text-white">Enterprise IT &amp; Incidents</p>
+                            </dt>
+                            <dd className="mt-2 ml-16 text-base text-slate-500 dark:text-slate-400">
+                                7+ years at SITA managing ServiceNow incident lifecycles, Active Directory, WDS/WSUS, and 24/7 aviation operations at Mohammed V Airport.
                             </dd>
                         </div>
                     </dl>

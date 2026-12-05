@@ -7,9 +7,10 @@ import { Float, Sphere, MeshDistortMaterial } from '@react-three/drei';
 import { ArrowDown } from 'lucide-react';
 
 const titles = [
+    "iTAC MES Key User",
+    "Automotive IT/OT Engineer",
     "Technical Field Support Engineer",
-    "Full Stack Developer",
-    "Systems Administrator"
+    "Back-End & Full Stack Developer"
 ];
 
 const Hero = ({ isDarkMode }) => {
@@ -57,7 +58,7 @@ const Hero = ({ isDarkMode }) => {
                     <div className="sm:text-center md:max-w-2xl md:mx-auto lg:col-span-7 lg:text-left">
                         <div className="inline-flex items-center px-4 py-2 rounded-full border border-blue-500/30 bg-blue-500/10 backdrop-blur-sm text-blue-300 text-sm font-medium mb-8">
                             <span className="flex h-2.5 w-2.5 rounded-full bg-green-400 mr-3 animate-pulse shadow-[0_0_8px_rgba(74,222,128,0.5)]"></span>
-                            Available for IT Support & Field Ops Roles
+                            iTAC Key User @ Valeo · Tangier, Morocco
                         </div>
                         <h1 className="text-4xl tracking-tight font-extrabold sm:text-5xl md:text-6xl lg:text-7xl mb-6">
                             <span className="block text-slate-100">Hi, I'm</span>
@@ -69,7 +70,7 @@ const Hero = ({ isDarkMode }) => {
                             <span className="text-blue-400 font-semibold border-r-2 border-blue-400 pr-1 animate-pulse">
                                 {currentText}
                             </span>
-                            <br className="hidden sm:block" /> specialized in incident management, system integration, and delivering exceptional user experiences.
+                            <br className="hidden sm:block" /> Specialized in iTAC.MES.Suite administration, industrial IT/OT integration, automation tooling, and 24/7 operations.
                         </p>
                         <div className="mt-10 sm:max-w-lg sm:mx-auto sm:text-center lg:text-left lg:mx-0 flex flex-col sm:flex-row gap-5">
                             <a href="#contact" className="group relative inline-flex items-center justify-center px-8 py-4 text-base font-bold text-white transition-all duration-200 bg-blue-600 font-sans rounded-lg hover:bg-blue-700 hover:shadow-[0_0_20px_rgba(37,99,235,0.4)] hover:-translate-y-1 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-600">

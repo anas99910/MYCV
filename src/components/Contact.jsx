@@ -45,7 +45,7 @@ const Contact = () => {
                                 Let's connect
                             </h2>
                             <p className="mt-4 text-lg text-blue-100 dark:text-blue-200">
-                                I'm currently available for new opportunities. Whether you have a question about my experience or want to discuss a potential role, my inbox is always open.
+                                Feel free to reach out if you'd like to connect about industrial IT/OT, MES engineering, or software projects—my inbox is always open.
                             </p>
                             <div className="mt-8 space-y-6">
                                 <div className="flex items-center">
@@ -64,7 +64,7 @@ const Contact = () => {
                                     <div className="flex-shrink-0 bg-blue-500 dark:bg-blue-700 p-3 rounded-lg">
                                         <MapPin className="h-6 w-6 text-white" />
                                     </div>
-                                    <div className="ml-4 text-lg text-blue-50">Casablanca, Morocco</div>
+                                    <div className="ml-4 text-lg text-blue-50">Tangier Metropolitan Area, Morocco</div>
                                 </div>
                             </div>
                         </div>
