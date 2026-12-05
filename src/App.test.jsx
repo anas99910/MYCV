@@ -1,7 +1,9 @@
 import { describe, it, expect, vi, afterEach } from 'vitest';
-import { render, screen, cleanup } from '@testing-library/react';
+import { render, screen, cleanup, fireEvent, waitFor, act } from '@testing-library/react';
 import '@testing-library/jest-dom/vitest';
 import App from './App';
+import Terminal from './components/ui/Terminal';
+import { getLocalBotReply } from './utils/anasBot';
 
 afterEach(() => {
   cleanup();
@@ -82,5 +84,59 @@ describe('App DOM Rendering Tests', () => {
       'href',
       'https://github.com/anas99910'
     );
+  });
+
+  it('opens and closes certificate popup modals on click without opening a new window', async () => {
+    render(<App />);
+    const alxButton = screen.getByRole('button', {
+      name: /Preview ALX Software Engineering/i,
+    });
+    fireEvent.click(alxButton);
+    const dialog = screen.getByRole('dialog', {
+      name: /ALX Software Engineering/i,
+    });
+    expect(dialog).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Close certificate preview' }));
+    await waitFor(() => {
+      expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+    });
+
+    const diplomaButton = screen.getByRole('button', {
+      name: /Preview Specialized Diploma in Software Development/i,
+    });
+    fireEvent.click(diplomaButton);
+    expect(
+      screen.getByRole('dialog', { name: /Specialized Diploma in Software Development/i })
+    ).toBeInTheDocument();
+    fireEvent.keyDown(window, { key: 'Escape' });
+    await waitFor(() => {
+      expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+    });
+  });
+
+  it('answers terminal chat queries locally without any API key', () => {
+    expect(getLocalBotReply('hey')).toMatch(/offline portfolio assistant/i);
+    expect(getLocalBotReply('Tell me about Valeo')).toMatch(/iTAC\.MES\.Suite/i);
+    expect(getLocalBotReply('What about SITA?')).toMatch(/Mohammed V International Airport/i);
+    expect(getLocalBotReply('Does he know C# and PowerShell?')).toMatch(/PowerShell, C#, SQL/i);
+    expect(getLocalBotReply('Where can I see his certificates?')).toMatch(/e9x2zXB3rS/i);
+    expect(getLocalBotReply('completely unrelated question')).toMatch(/run completely offline/i);
+
+    vi.useFakeTimers();
+    try {
+      render(<Terminal />);
+      act(() => {
+        vi.advanceTimersByTime(3000);
+      });
+
+      const input = screen.getByPlaceholderText('Ask Anas AI anything or type a command...');
+      fireEvent.change(input, { target: { value: 'hey' } });
+      fireEvent.keyDown(input, { key: 'Enter' });
+
+      expect(screen.getByText(/Anas's offline portfolio assistant/i)).toBeInTheDocument();
+      expect(screen.queryByText(/Invalid API Key/i)).not.toBeInTheDocument();
+    } finally {
+      vi.useRealTimers();
+    }
   });
 });
